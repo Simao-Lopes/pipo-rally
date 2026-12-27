@@ -1,5 +1,6 @@
-// PIPÓ • RALLY 05.2  | mm | -Y front | Z0 top deck | USB = +X; OFF towards -X
-part="assembly";
+// Pipó Rally v1.0 | mm | Select one print part below; assembly is preview only.
+// PIPÓ • RALLY 1.0  | mm | -Y front | Z0 top deck | USB = +X; OFF towards -X
+part="assembly"; // [assembly,badge,deck,flash_L,flash_R,guard,hatch,hook,lock,plain_rail,plain_side,ramp,rear,roof,slider,stop,USB_rail,USB_side]
 usbSide=1; // +1 physical USB. Re-export both sides and rails if changed.
 F=27; E=16; plugW=29; plugH=22; // cable boot allowance included
 H=81; B=41; S=12; R=30; T=5; // Bluetooth rear Y=-S, cab clears 72+T. Bed clears R.
