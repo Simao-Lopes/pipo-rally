@@ -1,0 +1,23 @@
+A removable two-tone enclosure for the two-cell Keyestudio 4WD V2. Keep the six chassis mounts, move the original power switch through the external slider and reach the batteries through a hooked hatch. The battery hatch opens without removing the cab. The external slider operates the original switch: ON towards USB, OFF away from USB.
+
+ASSEMBLY MANUAL
+Download the attached Assembly.pdf before you start. It includes 27 illustrated steps, four exploded views and detailed workshop notes. The complete project, editable OpenSCAD source and offline guide are available at https://github.com/Simao-Lopes/pipo-rally
+
+CHECK THE FIT
+Check for a 94 mm straight upper deck, 120 mm between opposite screw centres and 84 mm between rows. The design assumes a rear transverse two-cell holder and a sliding power switch. Match the notched rail to the physical USB port. Print the rails first.
+
+PRINT SETTINGS AND PLATE ORDER
+Bambu Lab H2D · 0.4 mm nozzle · textured PEI · Generic PLA · 0.20 mm. Estimated 178 g · 6 h 07 min. One colour per plate, no supports or prime tower. Select each physical spool before printing. Check the selected spool in Preview. Normal startup purge still applies.
+1. Graphite: chassis rails
+2. Graphite: body panels and fittings
+3. Yellow: side armour, slider, badge and hatch
+4. Charcoal: screw guard
+
+HARDWARE
+Six original chassis screws, six M3 × 8, two M3 × 6, eight M3 × 10 and one additional magnetic M3 × 10 button head (Ø5.7 × 1.7 mm maximum). Use a magnetised straight driver, M3 × 0.5 hand tap and PLA-compatible adhesive. Print PDF page 48 (Note 16) at actual size and verify its 50 mm scale bar before positioning hooks.
+
+BEFORE ASSEMBLY
+Unplug USB and remove both cells for assembly. Check free movement, cable slack, retention and sharp edges before use. Secure the chassis with the wheels clear for the first powered test. Adult supervision required; this is not a certified toy. Keep batteries and small parts away from children.
+
+REUSE
+The original Pipó design, CAD, meshes, instructions, code and renders are dedicated to the public domain under CC0 1.0 Universal. Copy, share, remix and sell them. Credit is appreciated, never required. This covers only the creator’s rights, not third-party marks, software or vendor profiles.

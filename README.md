@@ -2,9 +2,11 @@
 
 A removable two-tone enclosure for the two-cell Keyestudio 4WD V2. Keep the six chassis mounts, move the original power switch through the external slider and reach the batteries through a hooked hatch.
 
-**[Download the complete kit](https://github.com/Simao-Lopes/pipo-rally/releases/download/v1.0/Pipo-Rally-v1.0.zip)** · [Illustrated PDF](Assembly.pdf) · [Offline web manual](https://github.com/Simao-Lopes/pipo-rally/releases/download/v1.0/Assembly.html) · [H2D project](https://github.com/Simao-Lopes/pipo-rally/releases/download/v1.0/Rally_H2D.3mf)
+**[Download the complete v1.0 kit](https://github.com/Simao-Lopes/pipo-rally/releases/download/v1.0/Pipo-Rally-v1.0.zip)** · [PDF](Assembly.pdf) · [Offline HTML](https://github.com/Simao-Lopes/pipo-rally/releases/download/v1.0/Assembly.html) · [Assembly animation](https://github.com/Simao-Lopes/pipo-rally/releases/download/v1.0/Assembly.mp4) · [Exploded view](Images/Exploded-1.png) · [H2D project](Rally_H2D.3mf)
 
 ![Pipó Rally assembled geometry](Preview.png)
+
+[Parts gallery](Images/Parts/) · [MakerWorld listing text](MakerWorld/Description.txt) · [Description + manual](MakerWorld/Pipo-Rally-Description-and-Manual.pdf)
 
 ## Start here
 
@@ -23,7 +25,7 @@ A removable two-tone enclosure for the two-cell Keyestudio 4WD V2. Keep the six 
 
 Bambu Lab H2D · 0.4 mm nozzle · textured PEI · Generic PLA · 0.20 mm. Estimated **178 g · 6 h 07 min**. One colour per plate, no supports or prime tower. Select each physical spool before printing. Some Bambu CLI summaries show the first spool for later plates; verify the active colour in Preview. Normal startup purge still applies. For other printers, use the STLs and slice with your own profile.
 
-Six original chassis screws, six M3 × 8, two M3 × 6, eight M3 × 10 and one additional magnetic M3 × 10 button head (Ø5.7 × 1.7 mm maximum). Use a magnetised straight driver, M3 × 0.5 hand tap and PLA-compatible adhesive. Print PDF page 16 at **actual size** and verify its 50 mm scale bar before positioning hooks.
+Six original chassis screws, six M3 × 8, two M3 × 6, eight M3 × 10 and one additional magnetic M3 × 10 button head (Ø5.7 × 1.7 mm maximum). Use a magnetised straight driver, M3 × 0.5 hand tap and PLA-compatible adhesive. Print PDF page 48 (Note 16) at **actual size** and verify its 50 mm scale bar before positioning hooks.
 
 ## Edit and rebuild
 
@@ -42,4 +44,8 @@ X points towards USB, the sensor is at negative Y and the top acrylic is Z = 0. 
 
 Unplug USB and remove both cells for assembly. Check free movement, cable slack, retention and sharp edges before use. Secure the chassis with the wheels clear for the first powered test. Adult supervision required; this is not a certified toy. Keep batteries and small parts away from children.
 
-Independent design by [Simao-Lopes](https://github.com/Simao-Lopes). Not affiliated with Keyestudio or Bambu Lab. No reuse licence has been granted. Contact the author for permission to adapt or redistribute.
+Independent design by [Simao-Lopes](https://github.com/Simao-Lopes). Not affiliated with Keyestudio or Bambu Lab.
+
+## CC0 1.0
+
+The original Pipó design, CAD, meshes, instructions, code and renders are dedicated to the public domain under CC0 1.0 Universal. Copy, share, remix and sell them. Credit is appreciated, never required. This covers only the creator’s rights, not third-party marks, software or vendor profiles. See [LICENSE](LICENSE).

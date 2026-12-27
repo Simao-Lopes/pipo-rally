@@ -1,0 +1,10 @@
+Bambu Lab H2D · 0.4 mm nozzle · textured PEI · Generic PLA · 0.20 mm. Estimated 178 g · 6 h 07 min. One colour per plate, no supports or prime tower. Select each physical spool before printing. Check the selected spool in Preview. Normal startup purge still applies.
+
+1. Graphite: chassis rails
+2. Graphite: body panels and fittings
+3. Yellow: side armour, slider, badge and hatch
+4. Charcoal: screw guard
+
+Check for a 94 mm straight upper deck, 120 mm between opposite screw centres and 84 mm between rows. The design assumes a rear transverse two-cell holder and a sliding power switch. Match the notched rail to the physical USB port. Print the rails first.
+
+See Assembly.pdf for the assembly sequence and hardware list.
